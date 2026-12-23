@@ -30,6 +30,10 @@
   <project name="cleverca22/not-os" path="platforms/not-os" groups="nixos" revision="refs/heads/master"/>
   <!-- systems -->
   <project name="cloudripper/NixLFS" path="systems/NixLFS" groups="nixos" revision="refs/heads/main"/>
+  <!-- cloud-gouv (systems) -->
+  <project path="cloud-gouv/securix" name="cloud-gouv/securix-infra" groups="nixos" revision="refs/heads/main" remote="github" />
+  <project path="cloud-gouv/bureautix-examples" name="cloud-gouv/bureautix-examples" groups="nixos" revision="refs/heads/main" remote="github" />
+  <project path="cloud-gouv/securix-infra-reference-implementation" name="cloud-gouv/securix-infra-reference-implementation" groups="nixos" revision="refs/heads/main" remote="github" />
   <!-- iot -->
   <project name="cleverca22/rpi-nixos-example" path="iot/rpi-nixos-example" groups="nixos" revision="refs/heads/master"/>
   <project name="ElvishJerricco/rpi5-uefi-nix" path="iot/rpi5-uefi-nix" groups="nixos" revision="refs/heads/main"/>
